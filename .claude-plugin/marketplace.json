@@ -9,7 +9,13 @@
     {
       "name": "ribeirogab",
       "source": "./",
-      "description": "Plan a change, show how a product works, set a clear goal, and coordinate a delivery."
+      "description": "Set a clear goal for a long agent run."
+    },
+    {
+      "name": "ribeirogab-archive",
+      "source": "./archive",
+      "version": "2026.12.01-1",
+      "description": "Archived skills that are no longer maintained: show-design, how-it-works, and delivery-coordinator."
     }
   ]
 }
