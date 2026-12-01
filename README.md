@@ -5,6 +5,9 @@
 ## Skills
 
 - **[goal-prompt](skills/goal-prompt/SKILL.md)**: asks a few questions about an issue or a conversation, then writes a `/goal` prompt with done criteria you can check.
+- **[checkpoint](skills/checkpoint/SKILL.md)**: writes a handoff document so a fresh session can pick up the work, and replies with a resume prompt. With `--goal-prompt`, it replies with a `/goal` prompt instead.
+- **[blueprint](skills/blueprint/SKILL.md)**: plans a change end to end, what will be done and how, as an HTML page and a narrated video. It implements nothing.
+- **[video](skills/video/SKILL.md)**: makes a video with [HyperFrames](https://github.com/heygen-com/hyperframes), narrated with `edge-tts`.
 
 ## Install
 
@@ -12,7 +15,11 @@
 npx skills add ribeirogab/agent-skills --skill goal-prompt
 ```
 
+Replace `goal-prompt` with the skill you want. `checkpoint --goal-prompt` reads `goal-prompt`, and `blueprint` reads `video` for its video, so install those pairs together.
+
 Works with Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, and other agents that support Agent Skills.
+
+`blueprint` and `video` need Python 3. `video` also needs `ffmpeg`, `edge-tts`, and Node.js for `npx hyperframes`.
 
 ### Claude Code plugin
 
@@ -26,7 +33,9 @@ The skills then have the `ribeirogab:` prefix, for example `/ribeirogab:goal-pro
 
 ## Usage
 
-Your agent uses a skill when your request matches it. To call one by name, type `/goal-prompt` in Claude Code or `$goal-prompt` in Codex.
+Your agent uses a skill when your request matches it. To call one by name, type `/goal-prompt` in Claude Code or `$goal-prompt` in Codex. `checkpoint` and `blueprint` start only when you call them by name.
+
+The narration voice of `video` comes from `~/.config/ribeirogab/config.json`. See [the settings](skills/video/config.md).
 
 ## My workflow
 
@@ -60,4 +69,4 @@ The version of the `ribeirogab` plugin is in [`.claude-plugin/plugin.json`](.cla
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). [NOTICE](NOTICE) lists the files adapted from other projects and their licenses.

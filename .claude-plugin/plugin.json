@@ -1,7 +1,7 @@
 {
   "name": "ribeirogab",
-  "version": "2026.12.01-1",
-  "description": "Set a clear goal for a long agent run.",
+  "version": "2026.12.01-2",
+  "description": "Write /goal prompts and handoffs, plan a change as a page and a narrated video, and make videos with HyperFrames.",
   "author": {
     "name": "Gabriel Ribeiro",
     "url": "https://github.com/ribeirogab"

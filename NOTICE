@@ -1,0 +1,93 @@
+agent-skills
+Copyright (c) 2026 Gabriel Ribeiro. Licensed under the MIT License (see LICENSE).
+
+agent-skills adapts files from the projects below. Each adapted file keeps the
+license of its source for the adapted parts.
+
+-------------------------------------------------------------------------------
+pstack
+https://github.com/cursor/plugins/tree/main/pstack
+Copyright (c) 2026 Lauren Tan. MIT License.
+
+Adapted files, with their pstack source:
+
+- skills/blueprint/worker.md: skills/poteto-mode/worker.md
+- skills/blueprint/effort.md: the "Subagents" section of
+  skills/poteto-mode/SKILL.md
+- skills/blueprint/principles.md: the "Principles" section of
+  skills/poteto-mode/SKILL.md
+- skills/blueprint/principles/<name>.md: skills/principle-<name>/SKILL.md,
+  copied, with the description as the first paragraph and the links to other
+  pstack skills removed
+- skills/blueprint/harness/claude-code.md: docs/harness/claude-code.md
+- skills/blueprint/harness/codex.md: docs/harness/claude-code.md
+- skills/blueprint/unslop.md: skills/unslop/SKILL.md
+- skills/blueprint/SKILL.md: skills/architect/SKILL.md, skills/arena/SKILL.md,
+  the probes of skills/poteto-mode/playbooks/multi-phase-plan.md, and the
+  grounding of skills/how/SKILL.md and skills/why/SKILL.md
+
+MIT License
+
+Copyright (c) 2026 Lauren Tan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+HyperFrames
+https://github.com/heygen-com/hyperframes
+Copyright HeyGen. Licensed under the Apache License, Version 2.0.
+
+The video skill builds HyperFrames projects and renders them with the
+hyperframes CLI, which it runs from npm and does not redistribute. No
+HyperFrames source file is copied.
+A copy of the Apache License 2.0 is at https://www.apache.org/licenses/LICENSE-2.0
+
+-------------------------------------------------------------------------------
+skills by Matt Pocock
+https://github.com/mattpocock/skills
+Copyright (c) 2026 Matt Pocock. MIT License.
+
+Adapted files, with their source:
+
+- skills/checkpoint/SKILL.md: skills/productivity/handoff/SKILL.md, copied, with
+  the resume prompt and the --goal-prompt option added
+- skills/blueprint/SKILL.md: the no-interview synthesis of
+  skills/engineering/to-spec/SKILL.md, and its Testing and Out of scope sections
+
+MIT License
+
+Copyright (c) 2026 Matt Pocock
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

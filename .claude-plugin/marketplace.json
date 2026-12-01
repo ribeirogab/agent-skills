@@ -9,7 +9,7 @@
     {
       "name": "ribeirogab",
       "source": "./",
-      "description": "Set a clear goal for a long agent run."
+      "description": "Write /goal prompts and handoffs, plan a change as a page and a narrated video, and make videos with HyperFrames."
     },
     {
       "name": "ribeirogab-archive",
