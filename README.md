@@ -7,6 +7,7 @@
 - **[goal-prompt](skills/goal-prompt/SKILL.md)**: asks a few questions about an issue or a conversation, then writes a `/goal` prompt with done criteria you can check.
 - **[checkpoint](skills/checkpoint/SKILL.md)**: writes a handoff document so a fresh session can pick up the work, and replies with a resume prompt. With `--goal-prompt`, it replies with a `/goal` prompt instead.
 - **[blueprint](skills/blueprint/SKILL.md)**: plans a change end to end, what will be done and how, as an HTML page and a narrated video. It implements nothing.
+- **[sketch](skills/sketch/SKILL.md)**: sketches a change before the code as a short HTML page you read in five minutes, with the choices it made for you and how to override each one. `--video` adds a narrated video. It implements nothing.
 - **[video](skills/video/SKILL.md)**: makes a video with [HyperFrames](https://github.com/heygen-com/hyperframes), narrated with `edge-tts`.
 
 ## Install
@@ -19,7 +20,7 @@ Replace `goal-prompt` with the skill you want. `checkpoint --goal-prompt` reads 
 
 Works with Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, and other agents that support Agent Skills.
 
-`blueprint` and `video` need Python 3. `video` also needs `ffmpeg`, `edge-tts`, and Node.js for `npx hyperframes`.
+`blueprint`, `sketch`, and `video` need Python 3. `video` and `sketch --video` also need `ffmpeg`, `edge-tts`, and Node.js for `npx hyperframes`.
 
 ### Claude Code plugin
 
@@ -35,7 +36,7 @@ The skills then have the `ribeirogab:` prefix, for example `/ribeirogab:goal-pro
 
 Your agent uses a skill when your request matches it. To call one by name, type `/goal-prompt` in Claude Code or `$goal-prompt` in Codex. `checkpoint` and `blueprint` start only when you call them by name.
 
-The narration voice of `video` comes from `~/.config/ribeirogab/config.json`. See [the settings](skills/video/config.md).
+The narration voice of `video` and `sketch` comes from `~/.config/ribeirogab/config.json`, and so does the page theme of `sketch`. See [the settings](skills/sketch/config.md).
 
 ## My workflow
 
