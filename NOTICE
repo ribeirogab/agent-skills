@@ -68,9 +68,8 @@ Adapted files, with their source:
 
 - archive/skills/checkpoint/SKILL.md: skills/productivity/handoff/SKILL.md,
   copied, with the resume prompt and the --goal-prompt option added
-- skills/handoff/SKILL.md: skills/productivity/handoff/SKILL.md, rewritten in
-  Brazilian Portuguese, with the sections of the file and the text to paste
-  added
+- skills/handoff/SKILL.md: skills/productivity/handoff/SKILL.md, rewritten,
+  with the sections of the file and the text to paste added
 - archive/skills/blueprint/SKILL.md: the no-interview synthesis of
   skills/engineering/to-spec/SKILL.md, and its Testing and Out of scope sections
 

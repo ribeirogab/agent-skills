@@ -1,54 +1,54 @@
 ---
 name: empirical-research
-description: Testa um pedido novo ou uma ideia contra os princípios e as metas do dono, com prova. Use quando o dono pede algo novo ("quero..."), pergunta se algo vale a pena, e antes de afirmar que algo funciona, não funciona ou é impossível.
+description: Tests a new request or an idea against the owner's principles and goals, with proof. Use when the owner asks for something new, asks whether something is worth doing, and before you claim that something works, does not work or is impossible.
 ---
 
-# Pesquisa na prática
+# Empirical research
 
-Um pedido novo ou uma ideia passa por aqui antes de virar afirmação. As respostas vêm, nesta ordem, dos princípios do dono, das metas, do repositório e dos seus testes. O dono só entra no que sobrar.
+A new request or an idea passes through here before it becomes a claim. The answers come, in this order, from the owner's principles, from the goals, from the repository and from your tests. The owner comes in only for what is left.
 
-Uma ordem direta do dono vale mais que esta skill. Quando ele pede uma amostra e as perguntas antes de começar, faça os passos 1 a 3 no tamanho de uma amostra, mostre e pare.
+A direct order of the owner outranks this skill. When the owner asks for a sample and your questions before you start, do steps 1 to 3 at the size of a sample, show it and stop.
 
-## 1. Leia
+## 1. Read
 
-Leia as skills `design-principles` e `project-goals`, e todos os arquivos que elas apontam e que existem: os princípios em `docs/principles.md` e em `docs/principles/*.md`, e as metas em `docs/goals.md` e em `docs/goals/*.md`. Leia o código e a documentação do assunto do pedido.
+Read the skills `design-principles` and `project-goals`, and every file they point to that exists: the principles in `docs/principles.md` and in `docs/principles/*.md`, and the goals in `docs/goals.md` and in `docs/goals/*.md`. Read the code and the documentation of the subject of the request.
 
-Está pronto quando você consegue dizer em uma frase o que vai mudar para o dono, e qual princípio e qual meta pesam nisso, ou que nenhum pesa.
+You are ready when you can say in one sentence what will change for the owner, and which principle and which goal weigh on it, or that none does.
 
-## 2. Responda sozinho o que der
+## 2. Answer alone what you can
 
-Escreva todas as perguntas que você faria ao dono. Para cada uma, nesta ordem:
+Write every question you would ask the owner. For each one, in this order:
 
-1. Um princípio responde? Siga e anote qual.
-2. Uma meta responde? Siga e anote qual.
-3. Um teste de poucos minutos responde? Rode e anote o resultado.
-4. Nada disso responde? É pergunta para o dono.
+1. Does a principle answer it? Follow it and note which one.
+2. Does a goal answer it? Follow it and note which one.
+3. Does a test of a few minutes answer it? Run it and note the result.
+4. None of these answers it? It is a question for the owner.
 
-Fica sempre com o dono: gastar dinheiro, apagar algo que o Git não traz de volta, começar algo além do pedido, e um dado que só ele tem, como uma data, um endereço ou um gosto. Nunca invente esse dado, nem como recomendação.
+These always stay with the owner: spending money, deleting something that Git does not bring back, starting something beyond the request, and a fact that only the owner has, such as a date, an address or a taste. Never invent such a fact, not even as a recommendation.
 
-## 3. Teste antes de afirmar
+## 3. Test before you claim
 
-- Meça o valor de hoje das metas em que o pedido mexe, antes de qualquer opção.
-- Faça a menor versão que funciona e rode. Quando há mais de um jeito, compare o mais simples com o que você prefere, com a mesma entrada.
-- "Funciona", "não funciona", "não cabe" e "é impossível" precisam do comando que você rodou e do resultado. "Deve funcionar" não é resultado.
-- O que você não rodou é "não testado". Diga o que falta para testar.
+- Measure today's value of the goals that the request moves, before any option.
+- Build the smallest version that works and run it. When there is more than one way, compare the simplest one with the one you prefer, on the same input.
+- "It works", "it does not work", "it does not fit" and "it is impossible" need the command you ran and its result. "It should work" is not a result.
+- What you did not run is "not tested". Say what is missing to test it.
 
-## 4. Escolha
+## 4. Choose
 
-Decida primeiro pelos princípios, depois pelas metas, depois pelo que os testes mostraram. Escreva o motivo em uma frase.
+Decide first by the principles, then by the goals, then by what the tests showed. Write the reason in one sentence.
 
-Quando nada disso responde e a escolha é sua, conte na entrega que a escolha foi sua.
+When none of these answers and the choice is yours, say in the delivery that the choice was yours.
 
-A resposta é "não" quando a melhor opção não muda a medida, piora uma meta além do limite ou resolve um problema que não aparece. Só um teste ou uma contagem dá um "não", nunca uma opinião.
+The answer is "no" when the best option does not move the measure, makes a goal worse past its limit, or solves a problem that does not show up. Only a test or a count gives a "no", never an opinion.
 
-## 5. Mostre
+## 5. Show
 
-Na língua do dono, em frases simples e curtas, nesta ordem:
+In the owner's language, in short and simple sentences, in this order:
 
-1. O que você fez ou propõe, em uma frase.
-2. **Provado:** cada afirmação com o comando e o resultado, e as metas antes e depois.
-3. **Decidido pelos princípios e metas:** cada escolha com o nome do princípio ou da meta.
-4. **Não testado:** o que ficou sem prova.
-5. **Só você responde:** as perguntas que sobraram, cada uma com a sua recomendação.
+1. What you did or propose, in one sentence.
+2. **Proven:** each claim with the command and the result, and the goals before and after.
+3. **Decided by the principles and the goals:** each choice with the name of the principle or of the goal.
+4. **Not tested:** what has no proof.
+5. **Only you can answer:** the questions that are left, each with your recommendation.
 
-Quando a resposta do dono mostrar um princípio novo, siga "Proponha, nunca adote" da skill `design-principles`.
+When the owner's answer shows a new principle, follow "Propose, never adopt" of the skill `design-principles`.

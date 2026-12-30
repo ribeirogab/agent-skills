@@ -10,7 +10,7 @@
 - **[handoff](skills/handoff/SKILL.md)**: writes a handoff file with the state of the task, so a fresh conversation can pick up the work, and replies with the text to paste there.
 - **[video](skills/video/SKILL.md)**: makes a video with [HyperFrames](https://github.com/heygen-com/hyperframes), narrated with `edge-tts`.
 
-`design-principles`, `project-goals`, `empirical-research`, and `handoff` are written in Brazilian Portuguese. The first three hold only the method: the principles and the goals stay in each repository. A principle is one sentence. A goal is a number, with the command that measures it, its value today and its limit. The three names come from the skills that [Lauren Tan](https://x.com/poteto/status/2137630422595231887) described; the text here is not hers.
+`design-principles`, `project-goals`, and `empirical-research` hold only the method: the principles and the goals stay in each repository. A principle is one sentence. A goal is a number, with the command that measures it, its value today and its limit. The three names come from the skills that [Lauren Tan](https://x.com/poteto/status/2137630422595231887) described; the text here is not hers.
 
 ## Install
 

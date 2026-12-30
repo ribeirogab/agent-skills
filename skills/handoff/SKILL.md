@@ -1,52 +1,52 @@
 ---
 name: handoff
-description: Passa o trabalho desta conversa para uma conversa nova, com um arquivo de handoff que guarda o estado da tarefa e o texto pronto para colar. Use quando a mensagem do dono começar com "handoff", ou quando ele pedir para passar o trabalho para outra conversa ou sessão. A conversa que recebe um handoff não usa esta skill: ela lê o arquivo e continua.
+description: Passes the work of this conversation to a fresh conversation, with a handoff file that holds the state of the task and the text ready to paste. Use when the owner's message starts with "handoff", or when the owner asks to pass the work to another conversation or session. The conversation that receives a handoff does not use this skill, it only reads the file and continues.
 ---
 
 # Handoff
 
-Escreva um arquivo de handoff para que um agente novo, que não leu esta conversa, continue o trabalho. Depois devolva o texto que o dono cola na conversa nova.
+Write a handoff file so that a fresh agent, which did not read this conversation, continues the work. Then reply with the text that the owner pastes in the new conversation.
 
-O trabalho desta conversa para no handoff: não continue a tarefa nesta resposta, nem quando o turno voltar, até o dono mandar continuar aqui.
+The work of this conversation stops at the handoff: do not continue the task in this reply, nor when the turn comes back, until the owner tells you to continue here.
 
-Quando o dono disse para que serve a próxima conversa, escreva o handoff para esse fim.
+When the owner said what the next conversation is for, write the handoff for that purpose.
 
-## 1. Onde gravar
+## 1. Where to save
 
-Grave `handoff.md` na pasta de arquivos temporários da tarefa, nunca dentro do repositório:
+Save `handoff.md` in the folder of temporary files of the task, never inside the repository:
 
-- Quando as regras da sessão dizem onde ficam os arquivos temporários, siga essas regras.
-- Senão, use uma pasta com o nome da tarefa no diretório temporário do sistema (`$TMPDIR`, senão `/tmp`; `%TEMP%` no Windows).
+- When the session's rules say where temporary files go, follow those rules.
+- Otherwise, use a folder named after the task in the temporary directory of the system (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows).
 
-Quando a tarefa já tem um handoff, atualize esse arquivo em vez de criar outro.
+When the task already has a handoff, update that file instead of creating another one.
 
-## 2. O que entra
+## 2. What goes in
 
-Só o estado da tarefa, nesta ordem. Uma parte vazia não entra:
+Only the state of the task, in this order, in the language of the conversation. Leave out a part that is empty:
 
-1. **Pedido:** o que o dono pediu, com as palavras dele, e o "pronto quando", se existe.
-2. **Feito:** cada parte pronta, com a prova: commit, pull request, link ou caminho.
-3. **Falta:** o que falta, em ordem. A primeira linha é a primeira coisa a fazer.
-4. **Decisões do dono:** o que ele decidiu nesta conversa e ainda não está em nenhum arquivo, com as palavras dele.
-5. **Já tentado:** o que não funcionou e por quê, para o próximo agente não repetir.
-6. **Onde está:** repositório, branch, worktree, issue, pastas, e o que ficou rodando.
-7. **Espera o dono:** cada pergunta ainda sem resposta e cada aprovação que falta.
+1. **Request:** what the owner asked for, in the owner's words, and when it is done, if the request says so.
+2. **Done:** each finished part, with its proof: a commit, a pull request, a link or a path.
+3. **Left:** what is left, in order. The first line is the first thing to do.
+4. **Owner's decisions:** what the owner decided in this conversation that no file holds yet, in the owner's words.
+5. **Already tried:** what did not work and why, so the next agent does not repeat it.
+6. **Where it is:** the repository, the branch, the worktree, the issue, the folders, and what was left running.
+7. **Waits for the owner:** each question with no answer yet and each approval that is missing.
 
-Quando esta conversa usou uma skill que o próximo agente também precisa usar, cite a skill pelo nome.
+When this conversation used a skill that the next agent also needs, name the skill.
 
-## 3. O que não entra
+## 3. What stays out
 
-- O que já está em outro arquivo: spec, plano, issue, commit, diff, princípios e metas do projeto. Cite o caminho ou o link.
-- Senha, chave, token e dado pessoal.
-- A história da conversa. O próximo agente precisa do estado, não do caminho até ele.
+- What is already in another file: a spec, a plan, an issue, a commit, a diff, the principles and the goals of the project. Give the path or the link.
+- A password, a key, a token or personal data.
+- The history of the conversation. The next agent needs the state, not the road to it.
 
-## 4. Responda
+## 4. Reply
 
-Responda com o caminho do handoff e, em um bloco de código só, o texto pronto para colar na conversa nova:
+Reply with the path of the handoff and, in one code block, the text ready to paste in the new conversation:
 
-- **Esta conversa tem um texto de `/goal` ainda não cumprido,** rodando ou só escrito: devolva o mesmo texto, começando por `/goal `, com a linha `Handoff: <caminho> (leia primeiro)` logo abaixo da primeira linha. Quando o dono mudou um critério depois, o texto leva o critério novo.
-- **Não tem, ou o goal já foi cumprido:** devolva um texto de retomada, que manda ler o handoff primeiro e diz qual é a primeira coisa a fazer.
+- **This conversation has a `/goal` text that is not met yet,** running or only written: reply with the same text, starting with `/goal `, with the line `Handoff: <path> (read it first)` right below its first line. When the owner changed a criterion later, the text carries the new criterion.
+- **It has none, or the goal is already met:** reply with a resume text, which says to read the handoff first and names the first thing to do.
 
-Fora do bloco, não repita o conteúdo do handoff.
+Write the text in the language of the conversation. Outside the block, do not repeat the content of the handoff.
 
-Quando um `/goal` roda nesta conversa, o turno volta depois da resposta. Pergunte ao dono, uma vez e com a ferramenta de perguntas, se o trabalho continua aqui ou na conversa nova, e não volte à tarefa antes da resposta. Se for na conversa nova, peça para ele encerrar o goal daqui (`/goal clear` no Claude Code).
+When a `/goal` runs in this conversation, the turn comes back after the reply. Ask the owner, once and with the question tool, whether the work continues here or in the new conversation, and do not return to the task before the answer. If it is the new conversation, ask the owner to end the goal of this one (`/goal clear` in Claude Code).

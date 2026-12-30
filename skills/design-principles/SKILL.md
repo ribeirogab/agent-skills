@@ -1,56 +1,56 @@
 ---
 name: design-principles
-description: Os princípios com que o dono deste repositório decide, guardados em `docs/principles.md` ou em `docs/principles/*.md`. Leia antes de escolher entre jeitos de fazer algo, antes de descartar uma ideia ou uma ferramenta, e antes de fazer qualquer pergunta ao dono.
+description: The principles by which the owner of this repository decides, kept in `docs/principles.md` or in `docs/principles/*.md`. Read before you choose between ways of doing something, before you discard an idea or a tool, and before you ask the owner any question.
 ---
 
-# Princípios
+# Design principles
 
-Os princípios respondem "qual ele escolheria?". Esta skill diz como ler, usar e propor. O conteúdo é de cada repositório, e nunca entra nesta skill.
+The principles answer "which one would the owner choose?". This skill says how to read them, use them and propose one. The content belongs to each repository and never enters this skill.
 
-## 1. Leia
+## 1. Read
 
-Os princípios ficam em um destes lugares, ou nos dois, no repositório em que você está trabalhando:
+The principles are in one of these places, or in both, in the repository you are working in:
 
-- `docs/principles.md`: todos em um arquivo.
-- `docs/principles/*.md`: um arquivo por princípio ou por assunto.
+- `docs/principles.md`: all of them in one file.
+- `docs/principles/*.md`: one file per principle or per subject.
 
-Leia tudo o que existir, inteiro, antes da primeira escolha e antes da primeira pergunta. Quando existem os dois, valem os dois. Princípios do dono que as instruções da sessão já trazem valem junto.
+Read everything that exists, in full, before the first choice and before the first question. When both exist, both hold. Principles of the owner that the session's instructions already carry hold together with them.
 
-Quando nenhum existe, diga isso ao dono em uma linha e decida sem citar princípio nenhum. Não crie o arquivo nem a pasta.
+When neither exists, say so to the owner in one line and decide without citing any principle. Do not create the file or the folder.
 
-## 2. Decida por eles
+## 2. Decide by them
 
-Para cada escolha, e para cada pergunta que você faria ao dono:
+For each choice, and for each question you would ask the owner:
 
-1. Procure o princípio que responde.
-2. Quando um responde, siga a resposta, diga qual foi o princípio e continue sem perguntar.
-3. Quando nenhum responde, veja as metas (skill `project-goals`) e depois um teste (skill `empirical-research`).
-4. Só o que sobrar vira pergunta para o dono: uma vez só, com a sua recomendação.
+1. Look for the principle that answers it.
+2. When one answers, follow the answer, name the principle and go on without asking.
+3. When none answers, look at the goals (skill `project-goals`) and then at a test (skill `empirical-research`).
+4. Only what is left becomes a question for the owner: once, with your recommendation.
 
-Uma ordem direta do dono vale mais que um princípio. Quando a ordem contraria um princípio, siga a ordem e conte isso na entrega.
+A direct order of the owner outranks a principle. When the order goes against a principle, follow the order and say so in the delivery.
 
-## 3. Mostre
+## 3. Show
 
-Na resposta ao dono, separe em duas listas curtas:
+In your reply to the owner, write two short lists:
 
-- **Decidido pelos princípios:** cada escolha, com o nome do princípio.
-- **Só você responde:** as perguntas que nenhum princípio, nenhuma meta e nenhum teste respondeu.
+- **Decided by the principles:** each choice, with the name of the principle.
+- **Only you can answer:** the questions that no principle, no goal and no test answered.
 
-## 4. Proponha, nunca adote
+## 4. Propose, never adopt
 
-Só o dono inclui, muda ou tira um princípio, um de cada vez. A lista é curta de propósito.
+Only the owner adds, changes or removes a principle, one at a time. The list is short on purpose.
 
-Um princípio responde a muitas perguntas. Uma frase que responde a uma pergunta só é uma regra, e o lugar dela é a documentação do assunto.
+A principle answers many questions. A sentence that answers one question only is a rule, and its place is the documentation of that subject.
 
-Quando uma resposta ou uma correção do dono mostrar um princípio novo, proponha a ele, no máximo um por entrega:
+When an answer or a correction of the owner shows a new principle, propose it to the owner, at most one per delivery:
 
-1. A frase, em uma linha.
-2. O caso de onde ela veio, com as palavras dele.
-3. Duas outras decisões deste repositório que ela responderia, e uma que ela ainda erraria.
-4. O arquivo em que ela entraria.
+1. The sentence, in one line.
+2. The case it came from, in the owner's words.
+3. Two other decisions of this repository that it would answer, and one that it would still get wrong.
+4. The file it would enter.
 
-Não escreva nenhum arquivo de princípios antes do sim dele à proposta. Um "ok" ou um "aprovado" que responde a outra coisa não é esse sim. Sem resposta, repita a proposta uma vez, na entrega, e não proponha outro enquanto esse espera. Até lá a frase não é princípio, e nenhum arquivo do repositório a registra. Depois do sim, escreva em uma mudança só para isso, no formato que o repositório já usa:
+Do not write any principles file before the owner's yes to the proposal. An ok or an approval that answers something else is not that yes. With no answer, repeat the proposal once, in the delivery, and do not propose another one while this one waits. Until the yes, the sentence is not a principle, and no file of the repository records it. After the yes, write it in a change of its own, in the form the repository already uses:
 
-- Existe `docs/principles/`: um arquivo novo na pasta, ou o arquivo do assunto.
-- Existe só `docs/principles.md`: nesse arquivo.
-- Não existe nenhum: crie `docs/principles.md`.
+- `docs/principles/` exists: a new file in the folder, or the file of the subject.
+- Only `docs/principles.md` exists: that file.
+- Neither exists: create `docs/principles.md`.
