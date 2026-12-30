@@ -48,6 +48,6 @@ Reply with the path of the handoff and, in one code block, the text ready to pas
 - **The owner said what the next conversation is for:** reply with that request, in the owner's words and in the form the owner uses for a request, with the line `Handoff: <path> (read it first)` right below it.
 - **Neither:** reply with a resume text, which says to read the handoff first and names the first thing to do.
 
-Write the text in the language of the conversation. Outside the block, do not repeat the content of the handoff.
+Write the text in the language of the conversation, the words `read it first` of the Handoff line included; only the word `Handoff:` stays as it is. Outside the block, do not repeat the content of the handoff.
 
 When a `/goal` runs in this conversation, the turn comes back after the reply. Ask the owner, once and with the question tool, whether the work continues here or in the new conversation, and do not return to the task before the answer. If it is the new conversation, ask the owner to end the goal of this one (`/goal clear` in Claude Code).
