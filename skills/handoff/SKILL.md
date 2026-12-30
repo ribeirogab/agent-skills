@@ -9,7 +9,7 @@ Write a handoff file so that a fresh agent, which did not read this conversation
 
 The work of this conversation stops at the handoff: do not continue the task in this reply, nor when the turn comes back, until the owner tells you to continue here.
 
-When the owner said what the next conversation is for, write the handoff for that purpose.
+When the owner said what the next conversation is for, such as the next stage or another task, write the handoff for that purpose: the request is the new one, and what this conversation finished goes under "Done".
 
 ## 1. Where to save
 
@@ -44,8 +44,9 @@ When this conversation used a skill that the next agent also needs, name the ski
 
 Reply with the path of the handoff and, in one code block, the text ready to paste in the new conversation:
 
-- **This conversation has a `/goal` text that is not met yet,** running or only written: reply with the same text, starting with `/goal `, with the line `Handoff: <path> (read it first)` right below its first line. When the owner changed a criterion later, the text carries the new criterion.
-- **It has none, or the goal is already met:** reply with a resume text, which says to read the handoff first and names the first thing to do.
+- **The work continues as it is, and this conversation has a `/goal` text that is not met yet,** running or only written: reply with the same text, starting with `/goal `, with the line `Handoff: <path> (read it first)` right below its first line. When the owner changed a criterion later, the text carries the new criterion.
+- **The owner said what the next conversation is for:** reply with that request, in the owner's words and in the form the owner uses for a request, with the line `Handoff: <path> (read it first)` right below it.
+- **Neither:** reply with a resume text, which says to read the handoff first and names the first thing to do.
 
 Write the text in the language of the conversation. Outside the block, do not repeat the content of the handoff.
 
