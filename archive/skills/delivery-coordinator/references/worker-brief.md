@@ -10,7 +10,7 @@ Use the delegation tool of your harness, with these settings:
 - **Visibility**: a thread the user can open and write in.
 - **Notification**: you hear when the worker finishes or stops.
 - **Model and effort**: as `plan.md` says.
-- **Goal**: one end-state sentence with the stop point, such as "Deliver CKT-873 to staging, validated, and stop before production."
+- **Goal**: one end-state sentence with the stop point, such as "Deliver ABC-873 to staging, validated, and stop before production."
 
 ## Template
 

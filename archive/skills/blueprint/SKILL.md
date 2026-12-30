@@ -72,7 +72,7 @@ python3 <skill>/scripts/check_blueprint.py <folder>/blueprint.html --repo <each 
 
 ## 6. Make the video
 
-Skip this step when the user passed `--no-video`. Otherwise read `<skill>/../video/SKILL.md` and follow it, with `<folder>/video` as the folder and the user, as an engineer, as the audience. The user watches the video first and opens the page after it. The video explains what will be done, simply and directly: after it, the user knows what the change does and how it works, and opens the page for the details. When that file is missing, print `Skipped: the video. video is not installed.` and go on to the reply.
+Skip this step when the user passed `--no-video`. Otherwise read `<skill>/../video/SKILL.md`, or load the `video` skill when that file is missing, and follow it, with `<folder>/video` as the folder and the user, as an engineer, as the audience. The user watches the video first and opens the page after it. The video explains what will be done, simply and directly: after it, the user knows what the change does and how it works, and opens the page for the details. When the file is missing and no `video` skill is installed, print `Skipped: the video. video is not installed.` and go on to the reply.
 
 - Keep the narration at 1000 words or fewer in all, about six minutes. Say each point once, in plain words.
 - Open with Summary: what happens today and what happens after.
