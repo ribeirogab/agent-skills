@@ -7,6 +7,7 @@
 - **[design-principles](skills/design-principles/SKILL.md)**: makes the agent decide by the principles of the repository's owner, kept in `docs/principles.md` or `docs/principles/*.md`, before it asks. It proposes a new principle and writes it only after the owner's yes.
 - **[project-goals](skills/project-goals/SKILL.md)**: makes the agent measure a request against the goals of the repository, kept in `docs/goals.md` or `docs/goals/*.md`, before it builds and before it says the work is done.
 - **[empirical-research](skills/empirical-research/SKILL.md)**: tests a new request or an idea against the principles and the goals, with a command and its result behind every claim.
+- **[calibrate](skills/calibrate/SKILL.md)**: finds the principles and the goals of a repository with its owner. It reads the owner's past messages in Claude Code and Codex, tests each candidate, and asks about one at a time. The first run reads the last 30 days, and the next ones bring only what is new.
 - **[handoff](skills/handoff/SKILL.md)**: writes a handoff file with the state of the task, so a fresh conversation can pick up the work, and replies with the text to paste there.
 - **[video](skills/video/SKILL.md)**: makes a video with [HyperFrames](https://github.com/heygen-com/hyperframes), narrated with `edge-tts`.
 
@@ -18,9 +19,11 @@
 npx skills add ribeirogab/agent-skills --skill handoff
 ```
 
-Replace `handoff` with the skill you want. `empirical-research` reads `design-principles` and `project-goals`, so install the three together. `handoff` takes the folder of the `handoff` skill of [Matt Pocock's skills](https://github.com/mattpocock/skills), which it adapts: install only one of the two.
+Replace `handoff` with the skill you want. `empirical-research` reads `design-principles` and `project-goals`, so install the three together. `calibrate` writes the files that these skills read, and is optional. `handoff` takes the folder of the `handoff` skill of [Matt Pocock's skills](https://github.com/mattpocock/skills), which it adapts: install only one of the two.
 
 Works with Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, and other agents that support Agent Skills.
+
+`calibrate` needs Python 3 and Git. The agent that runs it reads your Claude Code and Codex messages about the repository, so they go to its model provider.
 
 `video` needs Python 3, `ffmpeg`, `edge-tts`, and Node.js for `npx hyperframes`.
 

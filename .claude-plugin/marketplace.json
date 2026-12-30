@@ -9,7 +9,7 @@
     {
       "name": "ribeirogab",
       "source": "./",
-      "description": "Make the agent decide by the owner's principles and goals and test before it claims, hand work off to a fresh conversation, and make videos with HyperFrames."
+      "description": "Find the owner's principles and goals, make the agent decide by them and test before it claims, hand work off to a fresh conversation, and make videos with HyperFrames."
     },
     {
       "name": "ribeirogab-archive",

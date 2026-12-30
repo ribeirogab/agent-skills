@@ -38,7 +38,7 @@ When the part has no measure, say so and show the result. Build a new measure on
 
 ## 5. Who changes the goals
 
-Only the owner adds, changes or removes a goal. Propose one in the delivery, with the command, today's value and the file it would enter. Do not write any goals file before the owner's yes to the proposal. After the yes, write it in the form the repository already uses:
+Only the owner adds, changes or removes a goal. Propose one in the delivery, with the command, today's value and the file it would enter. When `docs/calibration.md` exists, it lists what the owner refused: do not propose it again, and add there what the owner refuses now. Do not write any goals file before the owner's yes to the proposal. After the yes, write it in the form the repository already uses:
 
 - `docs/goals/` exists: the file of the part, or a new file in the folder.
 - Only `docs/goals.md` exists: that file.
