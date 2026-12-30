@@ -11,20 +11,21 @@ Copyright (c) 2026 Lauren Tan. MIT License.
 
 Adapted files, with their pstack source:
 
-- skills/blueprint/worker.md: skills/poteto-mode/worker.md
-- skills/blueprint/effort.md: the "Subagents" section of
+- archive/skills/blueprint/worker.md: skills/poteto-mode/worker.md
+- archive/skills/blueprint/effort.md: the "Subagents" section of
   skills/poteto-mode/SKILL.md
-- skills/blueprint/principles.md: the "Principles" section of
+- archive/skills/blueprint/principles.md: the "Principles" section of
   skills/poteto-mode/SKILL.md
-- skills/blueprint/principles/<name>.md: skills/principle-<name>/SKILL.md,
-  copied, with the description as the first paragraph and the links to other
-  pstack skills removed
-- skills/blueprint/harness/claude-code.md: docs/harness/claude-code.md
-- skills/blueprint/harness/codex.md: docs/harness/claude-code.md
-- skills/blueprint/unslop.md: skills/unslop/SKILL.md
-- skills/blueprint/SKILL.md: skills/architect/SKILL.md, skills/arena/SKILL.md,
-  the probes of skills/poteto-mode/playbooks/multi-phase-plan.md, and the
-  grounding of skills/how/SKILL.md and skills/why/SKILL.md
+- archive/skills/blueprint/principles/<name>.md:
+  skills/principle-<name>/SKILL.md, copied, with the description as the first
+  paragraph and the links to other pstack skills removed
+- archive/skills/blueprint/harness/claude-code.md: docs/harness/claude-code.md
+- archive/skills/blueprint/harness/codex.md: docs/harness/claude-code.md
+- archive/skills/blueprint/unslop.md: skills/unslop/SKILL.md
+- archive/skills/blueprint/SKILL.md: skills/architect/SKILL.md,
+  skills/arena/SKILL.md, the probes of
+  skills/poteto-mode/playbooks/multi-phase-plan.md, and the grounding of
+  skills/how/SKILL.md and skills/why/SKILL.md
 
 MIT License
 
@@ -65,9 +66,11 @@ Copyright (c) 2026 Matt Pocock. MIT License.
 
 Adapted files, with their source:
 
-- skills/checkpoint/SKILL.md: skills/productivity/handoff/SKILL.md, copied, with
-  the resume prompt and the --goal-prompt option added
-- skills/blueprint/SKILL.md: the no-interview synthesis of
+- archive/skills/checkpoint/SKILL.md: skills/productivity/handoff/SKILL.md,
+  copied, with the resume prompt and the --goal-prompt option added
+- skills/handoff/SKILL.md: skills/productivity/handoff/SKILL.md, rewritten,
+  with the sections of the file and the text to paste added
+- archive/skills/blueprint/SKILL.md: the no-interview synthesis of
   skills/engineering/to-spec/SKILL.md, and its Testing and Out of scope sections
 
 MIT License

@@ -16,7 +16,7 @@ You are the **coordinator** of a delivery: one parent issue split into stages, e
 
 ## State folder
 
-`~/tmp/<slug>/`, outside every worktree, so the coordinator and all workers read the same files. The slug is the parent issue key in lower case (`ckt-872`), or a short kebab-case name.
+`~/tmp/<slug>/`, outside every worktree, so the coordinator and all workers read the same files. The slug is the parent issue key in lower case (`abc-872`), or a short kebab-case name.
 
 Create it by copying the templates `README.md`, `plan.md`, `decisions.md`, `status.md`, and `log.md` from this skill's `assets/` into it. Its `README.md` holds the layout, the owner of each file, and the rules; follow them from then on. Keep the headings and field labels of the templates as they are, since the steps below name them; write the rest, template sentences included, in the language of your conversation with the user.
 
