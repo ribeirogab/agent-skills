@@ -45,7 +45,7 @@ When this conversation used a skill that the next agent also needs, name the ski
 
 Reply with the path of the handoff and, in one code block, the text ready to paste in the new conversation. With `--goal` or `--g`, follow section 5. Without them:
 
-- **The work continues as it is, and this conversation has a `/goal` text that is not met yet,** running or only written: reply with that `/goal` text again, with the same result, criteria, limits and stopping place, in the form of section 5. When the owner changed a criterion later, the text carries the new criterion.
+- **The work continues as it is, and this conversation has a `/goal` text that is not met yet,** running or only written: reply with that `/goal` text again, with only its result, criteria, limits and stopping place, in the form of section 5. When the owner changed a criterion later, the text carries the new criterion.
 - **The owner said what the next conversation is for:** reply with that request, in the owner's words and in the form the owner uses for a request, with the line `Handoff: <path> (read it first)` right below it.
 - **Neither:** reply with a resume text, which says to read the handoff first and names the first thing to do.
 
