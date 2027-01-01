@@ -20,11 +20,11 @@ BEFORE_LIMIT = 1200
 COPY_LENGTH = 60
 SAME = "same repository"
 MACHINE_TEXT = re.compile(
-    r"\[T3 Code: the agent in |\[Request interrupted by user|\[Historical \w+; |Context handoff \("
+    r"\[T3 Code: (the agent in |this message came through |scheduled task )|Delegated task node:|(Background command|Subagent) completed|Pull request #\d+ \(http|The user linked .{1,80} with |\[Request interrupted by user|\[Historical \w+; |Context handoff \("
     r"|This session is being continued from a previous conversation|This thread's goal is already set\."
     r"|Delegated task \"|Delegated tasks? finished\.|Your steer to thread thread:|Note: the T3 server restarted, |Note: Stop on this thread "
     r"|Update on pull request #\d+ \(http|Continue (from )?where you left off\.|# AGENTS\.md instructions"
-    r"|<(task-notification|teammate-message|local-command|command-|bash-|environment_context|codex_internal_context|user_instructions"
+    r"|<(task-notification|cross-session-message|agent-message|teammate-message|local-command|command-|bash-|environment_context|codex_internal_context|user_instructions"
     r"|user-prompt-submit-hook|INSTRUCTIONS|turn_aborted|subagent_notification)|<skill>\s*<name>"
 )
 SESSION_COMMAND = re.compile(r"/(clear|compact|context|cost|login|logout|resume|usage)$|/(autocompact|effort|fast|model)(\s+\S+)?$|/goal clear$")
@@ -151,6 +151,8 @@ def plain(content):
 
 
 def cleaned(text):
+    if text.startswith("Context handoff (") and "\nUser message:\n" in text:
+        text = text.rsplit("\nUser message:\n", 1)[1]
     text = MACHINE_BLOCK.sub("", text)
     if IDE_REQUEST in text:
         text = text.split(IDE_REQUEST, 1)[1]
@@ -218,8 +220,12 @@ def read_claude(lines, identity):
         if not is_claude_candidate(line):
             continue
         record = parsed(line)
-        if record.get("type") not in ("user", "attachment") or any(record.get(key) for key in ("isMeta", "isSidechain", "isCompactSummary")):
+        if record.get("type") not in ("user", "attachment") or any(record.get(key) for key in ("isSidechain", "isCompactSummary")) or (record.get("isMeta") and not record.get("commandTextBlocks")):
             continue
+        if record.get("isMeta"):
+            content = part_of(record, "message").get("content")
+            if isinstance(content, list):
+                record["message"]["content"] = content[:record["commandTextBlocks"].get("own", 1)]
         cwd = record.get("cwd") or opened_in or ""
         opened_in = opened_in or cwd
         if record.get("entrypoint") == "sdk-cli":

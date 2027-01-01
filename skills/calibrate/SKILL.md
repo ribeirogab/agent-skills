@@ -57,14 +57,14 @@ A candidate always comes from a decision of the owner, never only from your read
 
 A goal does not take the exam: its test is the command.
 
-Give `<work>/exam.md` to fresh agents that did not see this conversation, with one paragraph about the project and the principles it already has. Tell them to use only that text and to pick one option for each question. Run 3 agents without a new sentence and 3 with each sentence, in parallel. A decision is right when 2 of the 3 pick what the owner picked. When a verdict depends on one decision, run 3 more on each side before you follow it.
+Give `<work>/exam.md` to fresh agents that did not see this conversation, with one paragraph about the project and the principles it already has. Tell them to use only that text and to pick one option for each question. The agents must carry no memory and no instructions of the owner, because those can hold the answers: in Claude Code, use the agent type `Explore`, or `claude -p --safe-mode` in an empty folder, with `--tools ""` for the exam. Ask one of them first what instructions it carries, and change the kind of agent when it names any of the owner's. Run 3 agents without a new sentence and 3 with each sentence, in parallel. A decision is right when 2 of the 3 pick what the owner picked. When a verdict depends on one decision, run 3 more on each side before you follow it.
 
 For each sentence, follow the first line that fits:
 
 1. **It loses a decision:** make it narrower and test once more. If it still loses, drop it.
 2. **It wins a decision:** it is a candidate.
 3. **The exam has no decision about its subject:** give a fresh agent a small task that invites the same mistake, with and without the sentence. It is a candidate, with that result.
-4. **The agents were already right without it:** it is a candidate when the owner corrected an agent about this two times or more in the past, because real work misleads more than an exam, or when it comes from an answer of the first run. If not, drop it.
+4. **The agents were already right without it:** it is a candidate when it comes from an answer of the first run. When the owner corrected an agent about this two times or more in the past, real work can mislead more than an exam: do the small task of line 3, and it is a candidate only when the sentence changes the result. If not, drop it.
 5. **The agents were wrong with and without it:** try one other wording. If nothing changes, drop it.
 
 Never answer the exam yourself. When the harness has no subagents, start fresh sessions by its command line. When that is not possible either, the candidate says "not tested".
