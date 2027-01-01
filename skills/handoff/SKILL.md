@@ -55,7 +55,7 @@ In every case, with the option or without it:
 - Say in one line outside the block when the text is for `/goal`, because the block does not say it.
 - Outside the block, do not repeat the content of the handoff, except the list of decisions that the skill `goal-prompt` asks for.
 
-When a `/goal` runs in this conversation, the turn comes back after the reply. Ask the owner, once and with the question tool, whether the work continues here or in the new conversation, and do not return to the task before the answer. If it is the new conversation, ask the owner to end the goal of this one (`/goal clear` in Claude Code).
+When a `/goal` runs in this conversation, save the files, then ask the owner, once and with the question tool, whether the work continues here or in the new conversation, and do not return to the task before the answer. If it is the new conversation, send the reply of this section after the answer, with the block in full, and ask the owner to end the goal of this one (`/goal clear` in Claude Code).
 
 ## 5. The goal option
 
