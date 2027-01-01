@@ -21,6 +21,6 @@ Reply with the handoff path, then the prompt that resumes the work in a new sess
 
 ## With `--goal-prompt`
 
-Reply with the handoff path, then a `/goal` prompt in place of the resume prompt. When this conversation already has a `/goal` prompt, reuse it. Otherwise read `<skill>/../goal-prompt/SKILL.md` and follow it, with the handoff as its source. When that file is missing, reply with the resume prompt instead and name the command that installs it: `npx skills add ribeirogab/agent-skills --skill goal-prompt`. In both cases, add the line `Handoff: <path> (read it first)` below the prompt's `Source:` line, or below its first line when it has no `Source:`.
+Reply with the handoff path, then a `/goal` prompt in place of the resume prompt. When this conversation already has a `/goal` prompt, reuse it. Otherwise read `<skill>/../goal-prompt/SKILL.md`, or load the skill `goal-prompt` (`ribeirogab:goal-prompt` in the plugin) when that file is missing, and follow it, with the handoff as its source. When neither is available, reply with the resume prompt instead and name the command that installs it: `npx skills add ribeirogab/agent-skills --skill goal-prompt`. The `/goal` prompt has one line `Handoff: <path> (read it first)`, right after its first line: add it when it is missing.
 
 `<skill>` is the folder of this file, with links resolved (`realpath`).

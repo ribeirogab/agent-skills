@@ -9,13 +9,13 @@
     {
       "name": "ribeirogab",
       "source": "./",
-      "description": "Find the owner's principles and goals, make the agent decide by them and test before it claims, hand work off to a fresh conversation, and make videos with HyperFrames."
+      "description": "Find the owner's principles and goals, make the agent decide by them and test before it claims, hand work off to a fresh conversation, write the text of a goal, and make videos with HyperFrames."
     },
     {
       "name": "ribeirogab-archive",
       "source": "./archive",
-      "version": "2026.12.30-1",
-      "description": "Skills the author no longer uses, not maintained: goal-prompt, checkpoint, blueprint, sketch, show-design, how-it-works, and delivery-coordinator."
+      "version": "2027.01.01-1",
+      "description": "Skills the author no longer uses, not maintained: checkpoint, blueprint, sketch, show-design, how-it-works, and delivery-coordinator."
     }
   ]
 }
